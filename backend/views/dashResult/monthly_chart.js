@@ -1,4 +1,4 @@
-const allLabels = ["lakshit", "jain"];
+const allLabels = ["", "jain"];
 const inputData = [100, 134];
 const labelofLegend = "Dadbod";
 //Iske neeche haath mat lagaio agar samay pyara ho to

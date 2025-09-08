@@ -9,17 +9,17 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Om-dharra/CarbonLens.git"
+    "url": "git+https://github.com/AAKSHIBHARDWAJ/CarbonLens.git"
   },
   "keywords": [
     "ENJOY"
   ],
-  "author": "Lakshit Monis Om Piyush",
+  "author": "Aakshi Bhardwaj",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Om-dharra/CarbonLens/issues"
+    "url": "https://github.com/AAKSHIBHARDWAJ/CarbonLens/issues"
   },
-  "homepage": "https://github.com/Om-dharra/CarbonLens#readme",
+  "homepage": "https://github.com/AAKSHIBHARDWAJ/CarbonLens#readme",
   "dependencies": {
     "chart.js": "^4.4.1",
     "connect-flash": "^0.1.1",

@@ -6,7 +6,7 @@ const {isLoggedIn}=require("../middleware");
 
 const FootPrintDb=require("../models/FootprintDb");
 const VehicleDb=require("../models/VehicleDb");
-const API_KEY= process.env.API_KEY;
+const API_KEY= process.env.OPENAI_API_KEY;
 const OpenAI = require("openai");
 
 let domain_of_company;
